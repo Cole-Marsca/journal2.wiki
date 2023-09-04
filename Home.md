@@ -1,0 +1,1 @@
+This week in class we set up our virtual machines that we will be using for the semester. We downloaded everything needed to fully get setup so when we get set back up on our hardware, we can hit the ground running. We just needed to get permissions from the admin. 
